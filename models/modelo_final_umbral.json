@@ -1,0 +1,5 @@
+{
+  "modelo": "lightgbm",
+  "umbral": 0.9353355166214831,
+  "fpr_objetivo": 0.0136
+}

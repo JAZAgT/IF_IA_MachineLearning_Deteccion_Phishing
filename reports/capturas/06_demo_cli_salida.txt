@@ -1,0 +1,32 @@
+Modelo final: lightgbm | Umbral de decision: 0.9353 (FPR objetivo: 0.0136)
+
+URL #1681 | real: legitima  | predicho: legitima  | probabilidad: 0.5346
+  3 caracteristicas que mas influyeron en esta decision (SHAP):
+    + length_hostname = 31 (SHAP=+0.869)
+    + nb_www = 0 (SHAP=+0.730)
+    + shortest_word_path = 10 (SHAP=+0.712)
+
+URL #492 | real: phishing  | predicho: phishing  | probabilidad: 0.9969
+  3 caracteristicas que mas influyeron en esta decision (SHAP):
+    + nb_at = 1 (SHAP=+1.912)
+    + ratio_digits_url = 0.379746835 (SHAP=+1.151)
+    - nb_hyphens = 6 (SHAP=-1.114)
+
+URL #1244 | real: legitima  | predicho: legitima  | probabilidad: 0.1963
+  3 caracteristicas que mas influyeron en esta decision (SHAP):
+    + nb_qm = 1 (SHAP=+1.352)
+    - nb_www = 1 (SHAP=-1.207)
+    - length_url = 61 (SHAP=-0.768)
+
+URL #1614 | real: phishing  | predicho: legitima  | probabilidad: 0.0657
+  3 caracteristicas que mas influyeron en esta decision (SHAP):
+    - domain_in_brand = 1 (SHAP=-2.730)
+    - length_hostname = 16 (SHAP=-1.002)
+    + phish_hints = 1 (SHAP=+0.995)
+
+URL #1469 | real: phishing  | predicho: legitima  | probabilidad: 0.8914
+  3 caracteristicas que mas influyeron en esta decision (SHAP):
+    + nb_www = 0 (SHAP=+0.863)
+    + nb_qm = 1 (SHAP=+0.802)
+    + domain_in_brand = 0 (SHAP=+0.435)
+

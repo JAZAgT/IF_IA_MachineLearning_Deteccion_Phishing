@@ -1,0 +1,31 @@
+{
+  "duplicados": {
+    "filas_antes": 11430,
+    "urls_duplicadas_eliminadas": 1,
+    "filas_despues": 11429,
+    "legitimas": 5715,
+    "phishing": 5714
+  },
+  "resumen": {
+    "legitimas": {
+      "train": 3901,
+      "val": 932,
+      "test": 882
+    },
+    "phishing": {
+      "train": 3984,
+      "val": 851,
+      "test": 879
+    },
+    "total": {
+      "train": 7885,
+      "val": 1783,
+      "test": 1761
+    }
+  },
+  "solapamiento": {
+    "dominios_comunes_train_val": 0,
+    "dominios_comunes_train_test": 0,
+    "dominios_comunes_val_test": 0
+  }
+}
